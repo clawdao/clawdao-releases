@@ -1,0 +1,4 @@
+untrusted comment: signature from minisign secret key
+RUThRjnQw5E6D5NYcLY6cEiU/RGbMtKjwrU0CPaUxam4Mmr7aZDVsx5Vwgns9sAhW2rlBTEwUWS5DXO5b2icdpVO33jPeAFNsQI=
+trusted comment: file:ClawDao_aarch64.app.tar.gz
+qyMtL+rxYH9dDOI3/BweUGuuylh4q5qaMd9/STtS6njD3RpjlW6Ph26DH9rnt5DxGO6wkOosc7p5LUDq4a6gDA==
