@@ -1,0 +1,13 @@
+{
+  "version": "1.0.37",
+  "notes": "",
+  "pub_date": "2026-11-30T06:19:44.450Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "url": "https://clawdao.github.io/clawdao-releases/bundles/1.0.37/ClawDao_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUaFJqblF3NUU2RDRybllnQmU3NHMrNXhOc2c2ZWxhd3YzUC96bndMTzFhajJSbnZrSWNtMWh1TVFydnA5OFdydXVvdVNMZWdhQkZmQUZTaUpnNGE4MkJzS0lVWkZBY3dFPQp0cnVzdGVkIGNvbW1lbnQ6IGZpbGU6Q2xhd0Rhb191bml2ZXJzYWwuYXBwLnRhci5negpJaFl5Z2RScjZ2bCs1SjBGS0NaOXhSMDFSM3Y1RjJPU0ZjWHJ6SnNuZ01kZGhwZGZCV0hWSkpmR0doRHhPbDRlK0xZNkFKaWJudXFKaExkRjhRd25DUT09Cg==",
+      "sha256": "937cd909cdaead404006aaa95f9f40f608db4ed25bb885165d83d455fcc8bda7",
+      "sha512": "0YK7dafjqF9O23lIjp0ZGn/+skJ4afHrQINPlNviauxtQKGJsXfCQcXf2qQa0k55Fwtoruoqe1a3USeV4NisvA=="
+    }
+  }
+}
