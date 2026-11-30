@@ -1,19 +1,19 @@
 {
   "version": "1.0.37",
   "notes": "",
-  "pub_date": "2026-11-30T06:19:44.450Z",
+  "pub_date": "2026-11-30T09:46:42.325Z",
   "platforms": {
     "darwin-aarch64": {
       "url": "https://clawdao.github.io/clawdao-releases/bundles/1.0.37/ClawDao_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUaFJqblF3NUU2RDVOWWNMWTZjRWlVL1JHYk10S2p3clUwQ1BhVXhhbTRNbXI3YVpEVnN4NVZ3Z25zOXNBaFcycmxCVEV3VVdTNURYTzViMmljZHBWTzMzalBlQUZOc1FJPQp0cnVzdGVkIGNvbW1lbnQ6IGZpbGU6Q2xhd0Rhb19hYXJjaDY0LmFwcC50YXIuZ3oKcXlNdEwrcnhZSDlkRE9JMy9Cd2VVR3V1eWxoNHE1cWFNZDkvU1R0UzZuakQzUnBqbFc2UGgyNkRIOXJudDVEeEdPNndrT29zYzdwNUxVRHE0YTZnREE9PQo=",
-      "sha256": "72ee8ee00a1c897d1da5a9976f7407ebd3352905e8ccab2ce0cd3c8355b6fb70",
-      "sha512": "y2tX5U1mHk6KR0eADvFjJb02/dbcOM6Gy1stvWt/HZDJwXuMCNm7YzZMLq/isrTowzhy13+EGOL5IEk/xVDzKA=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUaFJqblF3NUU2RDc1eVZlaEI1bXk5dVdPSHRoRlRadWltQ2ZNZWU3R0pSMmZwMVo2UzBmVUU2QnRwdEo5Myt6VkQxQlQ1Sldla25XS2R6N1g1V1dLbVVDWmI3cHJjSHdJPQp0cnVzdGVkIGNvbW1lbnQ6IGZpbGU6Q2xhd0Rhb19hYXJjaDY0LmFwcC50YXIuZ3oKZDJtb2p1S0Z2eW1PWkZCb1pYbW9PbkQzUVJDMHJySWhEN2wvRS9RbGVNYzYxWDFsZ3ZPKzVlQnJyUTlIMWdQeVZmQ0Z6OUVpTnlDR0cvK3l0eXlEQXc9PQo=",
+      "sha256": "9d6f72427e734f58b96915f8324392adfd947cc21513ba89fa562fe959eaed3d",
+      "sha512": "IVLccztA84cv4OepD7RqFoIpTFlUQGNnuk/ZmFgwwQQuiw9FB+fAjcdbiCV4rdSsGu+5LYkIKWwAd5Jt+Ts90A=="
     },
     "darwin-x86_64": {
       "url": "https://clawdao.github.io/clawdao-releases/bundles/1.0.37/ClawDao_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUaFJqblF3NUU2RDRybllnQmU3NHMrNXhOc2c2ZWxhd3YzUC96bndMTzFhajJSbnZrSWNtMWh1TVFydnA5OFdydXVvdVNMZWdhQkZmQUZTaUpnNGE4MkJzS0lVWkZBY3dFPQp0cnVzdGVkIGNvbW1lbnQ6IGZpbGU6Q2xhd0Rhb191bml2ZXJzYWwuYXBwLnRhci5negpJaFl5Z2RScjZ2bCs1SjBGS0NaOXhSMDFSM3Y1RjJPU0ZjWHJ6SnNuZ01kZGhwZGZCV0hWSkpmR0doRHhPbDRlK0xZNkFKaWJudXFKaExkRjhRd25DUT09Cg==",
-      "sha256": "937cd909cdaead404006aaa95f9f40f608db4ed25bb885165d83d455fcc8bda7",
-      "sha512": "0YK7dafjqF9O23lIjp0ZGn/+skJ4afHrQINPlNviauxtQKGJsXfCQcXf2qQa0k55Fwtoruoqe1a3USeV4NisvA=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUaFJqblF3NUU2RCt3d2svT2JiYng3MVJSOFF0U3RwbzI0S2R3dzZsTDFCdENwZzAyeFhjSGMrWmRLMGI4TEs4ZWtHeGtOV0NCUVFrV2NwSS9ZckxHcnJDVGx1MWxNNkF3PQp0cnVzdGVkIGNvbW1lbnQ6IGZpbGU6Q2xhd0Rhb191bml2ZXJzYWwuYXBwLnRhci5negovMGJUVUxyNjdSTmRSUkY2R3J0UkRGZC9xVlVRVTVaSUwySFVtek0rYVY2RTlJUzdBQldWZTFHZlhqK1NIZzU4blFSVE9wU2QvV0ZZcWVabkhHUlVEUT09Cg==",
+      "sha256": "61d260648de76b67275dbda6e1936ded54767959c3bbba6d1e418c6603685caf",
+      "sha512": "MF59sb5zQIVFWO1JEs6ilJXrHr9nbCvyWmwTgJ5h3h1pzWGvf4wll/MjzKGRg0NLRuEdfD1uWLykX/Lplfrz8A=="
     }
   }
 }
